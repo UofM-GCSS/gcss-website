@@ -14,9 +14,9 @@ en:
       #help_text: "Accessibility Statement"
       #help_url: "/example-page/"
     ### calls to action ###
-    #main_cta:
-      #text: "Join"
-      #link: "/example-page/"
+    main_cta:
+      text: "Join us"
+      link: "https://discord.gg/rTYn2BurGG"
     #footer_cta:
       #text: "Join us"
       #link: "/example-page/"
@@ -55,16 +55,21 @@ en:
       url: "/exec/2026-2027"
       weight: 1
       parent: "executives"
-    - identifier: "events"
-      name: "Events"
-      url: "/events/"
-      weight: 3
     - identifier: "seminars"
       name: "CS Grad Seminars"
-      url: "/events/seminars"
+      url: "/cs-seminars/"
+      weight: 3
+    - identifier: "about"
+      name: "About"
+      url: "/cs-seminars/about"
       weight: 1
       post: "A seminar series where the speakers are graduate students."
-      parent: "events"
+      parent: "seminars"
+    - identifier: "f-2026"
+      name: "Fall 2026"
+      url: "/cs-seminars/fall-2026"
+      weight: 2
+      parent: "seminars"
     - identifier: "contact"
       name: "Contact"
       url: "/contact/"

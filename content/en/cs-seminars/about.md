@@ -13,7 +13,7 @@ Seminars are designed around a general CS audience, so that it is understandable
 
 ## When will it start?
 
-Hopefully, this semester! We are still trying to find a time slot that will work for most of us. Please see the links in the email we sent to all grad students.
+For Fall 2026, it already did! Tuesdays 16:30-17:30 biweekly (if we have an interested speaker that week).
 
 ## Why would I apply to be a speaker?
 
